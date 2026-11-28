@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wave Launcher</string>
+    <string name="search_hint">Search apps…</string>
+    <string name="drawer_search_hint">Search apps</string>
+    <string name="open_drawer">All apps</string>
+    <string name="open_settings">Launcher settings</string>
+    <string name="clear_close">Clear search or close</string>
+    <string name="no_apps">No launchable apps found.</string>
+    <string name="no_results">No apps match “%1$s”</string>
+    <string name="app_not_found">This app is no longer available.</string>
+    <string name="cannot_launch">Unable to open this app.</string>
+    <string name="menu_add_dock">Add to dock</string>
+    <string name="menu_remove_dock">Remove from dock</string>
+    <string name="menu_app_info">App info</string>
+    <string name="menu_uninstall">Uninstall</string>
+    <string name="dock_full">The dock is full. Remove an app first.</string>
+    <string name="action_failed">That action is not available on this device.</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="back">Back</string>
+    <string name="appearance">Appearance</string>
+    <string name="light_theme">Light theme</string>
+    <string name="appearance_desc">Switch between the dark navy look and a bright, airy look.</string>
+    <string name="wallpaper">Wallpaper</string>
+    <string name="wallpaper_desc">Pick an animated wave background or use a photo from your gallery.</string>
+    <string name="wallpaper_choose">Choose from gallery</string>
+    <string name="wallpaper_use_saved">Use saved image</string>
+    <string name="wallpaper_remove">Remove custom image</string>
+    <string name="wallpaper_in_use">Using your custom image.</string>
+    <string name="wallpaper_applying">Applying wallpaper…</string>
+    <string name="wallpaper_failed">Could not use that image.</string>
+    <string name="dock">Dock</string>
+    <string name="dock_desc">Choose up to 5 apps for the dock. You can also long-press any app in the drawer.</string>
+    <string name="dock_customize">Customize dock</string>
+    <string name="dock_reset">Reset to defaults</string>
+    <string name="dock_dialog_title">Dock apps (max 5)</string>
+    <string name="dock_none">No apps in the dock yet.</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="close">Close</string>
+    <string name="default_launcher">Default home app</string>
+    <string name="default_yes">Wave Launcher is your default home app.</string>
+    <string name="default_no">Wave Launcher is not your default home app yet.</string>
+    <string name="default_open">Choose default home app</string>
+    <string name="about">About</string>
+    <string name="about_desc">Wave Launcher 1.0 · offline, no accounts, no tracking.</string>
+    <string name="about_button">About Wave Launcher</string>
+</resources>

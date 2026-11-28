@@ -1,0 +1,15 @@
+Wave Launcher 1.0
+
+A fast, private, fully offline home screen for Android.
+
+• Live clock, date and instant app search
+• Glass-style dock you can customise
+• Animated wave wallpapers or your own photo
+• Dark and light themes
+
+Gestures
+• Swipe up on the home screen to open the app drawer
+• Long-press the home screen to open settings
+• Long-press any app for dock, info and uninstall actions
+
+Wave Launcher needs no account, no internet connection and no special permissions.

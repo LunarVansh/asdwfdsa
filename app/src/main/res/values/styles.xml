@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Wave" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/wave_navy_900</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:colorAccent">@color/wave_cyan</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+
+    <style name="Theme.Wave.Home" parent="Theme.Wave">
+        <item name="android:windowShowWallpaper">false</item>
+    </style>
+</resources>
